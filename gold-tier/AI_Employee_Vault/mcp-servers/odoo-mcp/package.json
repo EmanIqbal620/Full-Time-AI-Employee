@@ -1,0 +1,24 @@
+{
+  "name": "odoo-mcp",
+  "version": "1.0.0",
+  "description": "Odoo ERP MCP Server for AI Employee Vault",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "odoo-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": [
+    "odoo",
+    "mcp",
+    "accounting",
+    "erp"
+  ],
+  "author": "AI Employee Vault",
+  "license": "MIT"
+}

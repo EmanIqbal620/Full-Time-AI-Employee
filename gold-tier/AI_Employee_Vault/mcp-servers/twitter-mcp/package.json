@@ -1,0 +1,24 @@
+{
+  "name": "twitter-mcp",
+  "version": "1.0.0",
+  "description": "Twitter/X API MCP Server for AI Employee Vault",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "twitter-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": [
+    "twitter",
+    "mcp",
+    "social-media",
+    "x-api"
+  ],
+  "author": "AI Employee Vault",
+  "license": "MIT"
+}

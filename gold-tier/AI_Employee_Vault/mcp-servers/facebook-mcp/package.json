@@ -1,0 +1,24 @@
+{
+  "name": "facebook-mcp",
+  "version": "1.0.0",
+  "description": "Facebook Graph API MCP Server for AI Employee Vault",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "facebook-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": [
+    "facebook",
+    "mcp",
+    "social-media",
+    "graph-api"
+  ],
+  "author": "AI Employee Vault",
+  "license": "MIT"
+}

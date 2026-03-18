@@ -1,0 +1,1 @@
+Qwen test task: Please read this file, summarize it, and move it to Done folder after processing. This is a test to verify Qwen integration is working.

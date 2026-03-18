@@ -1,0 +1,101 @@
+# AI Employee Vault - Git Ignore File
+# Protects sensitive data and credentials
+
+# ─────────────────────────────────────────────────────────────
+# 🔐 CREDENTIALS & SECRETS (CRITICAL - NEVER COMMIT)
+# ─────────────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+.env.local
+.env.production
+credentials.json
+token.json
+token.pickle
+*.p12
+*.pem
+*.key
+secrets.json
+secrets.yaml
+secrets.yml
+config.secret.js
+config.private.json
+*.private
+service-account.json
+oauth-credentials.json
+
+# ─────────────────────────────────────────────────────────────
+# 📦 NODE MODULES
+# ─────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ─────────────────────────────────────────────────────────────
+# 🐍 PYTHON
+# ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ─────────────────────────────────────────────────────────────
+# 🔒 SESSION & CACHE FILES
+# ─────────────────────────────────────────────────────────────
+.whatsapp_session/
+*.session
+.cache/
+*.log
+
+# Log files (may contain sensitive data)
+Logs/*.log
+Logs/gmail_processed.log
+Logs/ralph-loop-status.md
+watcher_scripts/.pids/*.pid
+*.pid
+
+# Processed email data (may contain personal information)
+gmail_processed.log
+processed_emails.log
+
+# ─────────────────────────────────────────────────────────────
+# 💾 OS FILES
+# ─────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ─────────────────────────────────────────────────────────────
+# 📊 TEMPORARY FILES
+# ─────────────────────────────────────────────────────────────
+*.tmp
+*.swp
+*.swo
+*~
+.idea/
+.vscode/settings.json
+
+# ─────────────────────────────────────────────────────────────
+# 📝 OPTIONAL - IGNORE GENERATED CONTENT
+# ─────────────────────────────────────────────────────────────
+# Uncomment if you don't want to track these:
+
+# Done folder (completed tasks)
+# Done/*
+
+# Logs (activity logs)
+# Logs/*
+
+# Processed files
+# Processed/*

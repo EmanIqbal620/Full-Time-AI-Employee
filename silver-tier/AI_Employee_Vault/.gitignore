@@ -1,0 +1,81 @@
+# AI Employee Vault - Git Ignore File
+# Protects sensitive data and credentials
+
+# ─────────────────────────────────────────────────────────────
+# 🔐 CREDENTIALS & SECRETS (CRITICAL)
+# ─────────────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+credentials.json
+token.json
+*.p12
+*.pem
+*.key
+secrets.json
+config.secret.js
+
+# ─────────────────────────────────────────────────────────────
+# 📦 NODE MODULES
+# ─────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ─────────────────────────────────────────────────────────────
+# 🐍 PYTHON
+# ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ─────────────────────────────────────────────────────────────
+# 🔒 SESSION & CACHE FILES
+# ─────────────────────────────────────────────────────────────
+.whatsapp_session/
+*.session
+.cache/
+*.log
+
+# ─────────────────────────────────────────────────────────────
+# 💾 OS FILES
+# ─────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ─────────────────────────────────────────────────────────────
+# 📊 TEMPORARY FILES
+# ─────────────────────────────────────────────────────────────
+*.tmp
+*.swp
+*.swo
+*~
+.idea/
+.vscode/settings.json
+
+# ─────────────────────────────────────────────────────────────
+# 📝 OPTIONAL - IGNORE GENERATED CONTENT
+# ─────────────────────────────────────────────────────────────
+# Uncomment if you don't want to track these:
+
+# Done folder (completed tasks)
+# Done/*
+
+# Logs (activity logs)
+# Logs/*
+
+# Processed files
+# Processed/*

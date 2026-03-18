@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database for Odoo
+  db:
+    image: postgres:15
+    container_name: odoo-db
+    environment:
+      - POSTGRES_DB=postgres
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo
+    volumes:
+      - odoo-data:/var/lib/postgresql/data
+    networks:
+      - odoo-network
+    restart: unless-stopped
+
+  # Odoo ERP
+  odoo:
+    image: odoo:17
+    container_name: odoo
+    depends_on:
+      - db
+    ports:
+      - "8069:8069"
+    environment:
+      - ODOO_DB_HOST=db
+      - ODOO_DB_PORT=5432
+      - ODOO_DB_USER=odoo
+      - ODOO_DB_PASSWORD=odoo
+      - ODOO_DB_NAME=postgres
+      - ODOO_ADMIN_PASSWORD=admin
+    volumes:
+      - odoo-config:/etc/odoo
+      - odoo-addons:/mnt/extra-addons
+    networks:
+      - odoo-network
+    restart: unless-stopped
+
+networks:
+  odoo-network:
+    driver: bridge
+
+volumes:
+  odoo-data:
+  odoo-config:
+  odoo-addons:

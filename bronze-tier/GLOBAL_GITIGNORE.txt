@@ -1,0 +1,102 @@
+# =============================================================================
+# AI EMPLOYEE HACKATHON - GLOBAL GITIGNORE
+# =============================================================================
+# Root-level .gitignore for all tiers
+# This provides an additional safety layer for sensitive files
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# CRITICAL: CREDENTIALS & SECRETS (APPLIES TO ALL TIERS)
+# -----------------------------------------------------------------------------
+**/.env
+**/.env.local
+**/.env.*.local
+**/*.env
+
+# OAuth tokens and credentials
+**/credentials.json
+**/token.json
+**/service_account.json
+**/secrets.json
+**/mcp.json
+
+# API Keys and passwords
+**/*.key
+**/*.pem
+**/*.crt
+**/*.p12
+**/*.pfx
+
+# -----------------------------------------------------------------------------
+# VAULT SENSITIVE FILES (ALL TIERS)
+# -----------------------------------------------------------------------------
+**/AI_Employee_Vault/watcher_scripts/credentials.json
+**/AI_Employee_Vault/watcher_scripts/token.json
+**/AI_Employee_Vault/watcher_scripts/.env
+**/AI_Employee_Vault/watcher_scripts/*.session
+**/AI_Employee_Vault/mcp-servers/mcp.json
+**/AI_Employee_Vault/mcp-servers/*/config.json
+**/AI_Employee_Vault/mcp-servers/*/credentials.json
+**/AI_Employee_Vault/mcp-servers/*/token.json
+
+# Vault logs (may contain sensitive data)
+**/AI_Employee_Vault/Logs/
+**/AI_Employee_Vault/logs/
+**/AI_Employee_Vault/**/*.log
+
+# -----------------------------------------------------------------------------
+# PYTHON ARTIFACTS
+# -----------------------------------------------------------------------------
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/*.so
+**/.Python
+**/venv/
+**/ENV/
+**/env/
+**/.venv/
+**/.pytest_cache/
+**/.coverage
+**/htmlcov/
+
+# -----------------------------------------------------------------------------
+# IDE FILES
+# -----------------------------------------------------------------------------
+**/.vscode/settings.json
+**/.vscode/launch.json
+**/.vscode/tasks.json
+**/.idea/
+**/*.swp
+**/*.swo
+**/*~
+
+# -----------------------------------------------------------------------------
+# OS FILES
+# -----------------------------------------------------------------------------
+**/.DS_Store
+**/Thumbs.db
+**/Desktop.ini
+**/$RECYCLE.BIN/
+
+# -----------------------------------------------------------------------------
+# QWEN CODE
+# -----------------------------------------------------------------------------
+**/.qwen/
+**/.qwen-cache/
+
+# -----------------------------------------------------------------------------
+# COPIES AND BACKUPS
+# -----------------------------------------------------------------------------
+**/* - Copy/
+**/* - Copy.*
+**/*.backup
+**/*.old
+
+# -----------------------------------------------------------------------------
+# LOGS
+# -----------------------------------------------------------------------------
+**/logs/
+**/*.log
+
+# =============================================================================

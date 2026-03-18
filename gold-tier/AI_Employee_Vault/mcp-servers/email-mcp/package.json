@@ -1,0 +1,16 @@
+{
+  "name": "email-mcp",
+  "version": "1.0.0",
+  "description": "## Purpose Model Context Protocol (MCP) server for email operations. Enables the AI Employee to interact with email systems through a standardized interface.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "nodemailer": "^8.0.1"
+  }
+}

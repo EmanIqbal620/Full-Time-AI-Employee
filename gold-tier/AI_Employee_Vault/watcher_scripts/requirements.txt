@@ -1,0 +1,14 @@
+# AI Employee Vault - Python Dependencies
+# Gold Tier - 2026
+
+# HTTP Requests
+requests>=2.31.0
+
+# Twitter API
+tweepy>=4.14.0
+
+# MCP SDK (for future Python MCP clients)
+# mcp>=0.1.0
+
+# Optional: For enhanced functionality
+# python-dotenv>=1.0.0  # Environment variable management

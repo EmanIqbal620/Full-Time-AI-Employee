@@ -1,0 +1,253 @@
+{
+  "workflow_version": "1.0",
+  "last_updated": "2026-02-27T15:20:30.032657",
+  "tiers": {
+    "inbox": {
+      "description": "Incoming items dropped by users or external systems",
+      "folder": "Inbox",
+      "status_counts": {
+        "pending": 0,
+        "processing": 0,
+        "done": 0
+      }
+    },
+    "watcher": {
+      "description": "Monitors inbox and creates action items",
+      "folder": "Needs_Action",
+      "status_counts": {
+        "pending": 0,
+        "processing": 0,
+        "done": 0
+      }
+    },
+    "processor": {
+      "description": "AI agent that processes tasks",
+      "folder": "Done",
+      "status_counts": {
+        "pending": 0,
+        "processing": 0,
+        "done": 0
+      }
+    }
+  },
+  "tasks": {
+    "FILE_0f1f2f1a_20260227_145028": {
+      "name": "demo_task.txt",
+      "tier": "watcher",
+      "status": "pending",
+      "created": "2026-02-27T14:50:28.960825",
+      "history": [
+        {
+          "timestamp": "2026-02-27T14:50:29.012623",
+          "from": "inbox",
+          "to": "watcher"
+        }
+      ],
+      "updated": "2026-02-27T14:50:29.012607"
+    },
+    "FILE_04a793d7_20260227_145029": {
+      "name": "invoice_payment.txt",
+      "tier": "watcher",
+      "status": "pending",
+      "created": "2026-02-27T14:50:29.023179",
+      "history": [
+        {
+          "timestamp": "2026-02-27T14:50:29.379731",
+          "from": "inbox",
+          "to": "watcher"
+        }
+      ],
+      "updated": "2026-02-27T14:50:29.379707"
+    },
+    "FILE_dad591af_20260227_145029": {
+      "name": "qwen_test_task.txt",
+      "tier": "watcher",
+      "status": "pending",
+      "created": "2026-02-27T14:50:29.394738",
+      "history": [
+        {
+          "timestamp": "2026-02-27T14:50:29.468470",
+          "from": "inbox",
+          "to": "watcher"
+        }
+      ],
+      "updated": "2026-02-27T14:50:29.468458"
+    },
+    "FILE_2c7f0d1d_20260227_145305": {
+      "name": "test_qwen.txt",
+      "tier": "watcher",
+      "status": "pending",
+      "created": "2026-02-27T14:53:05.138567",
+      "history": [
+        {
+          "timestamp": "2026-02-27T14:53:05.204896",
+          "from": "inbox",
+          "to": "watcher"
+        }
+      ],
+      "updated": "2026-02-27T14:53:05.204881"
+    },
+    "FILE_c3c78356_20260227_145745": {
+      "name": "demo_workflow.txt",
+      "tier": "watcher",
+      "status": "done",
+      "created": "2026-02-27T14:57:45.469764",
+      "history": [
+        {
+          "timestamp": "2026-02-27T14:57:45.509130",
+          "from": "inbox",
+          "to": "watcher"
+        },
+        {
+          "timestamp": "2026-02-27T15:19:47.096529",
+          "from": "pending",
+          "to": "processing"
+        },
+        {
+          "timestamp": "2026-02-27T15:20:30.016323",
+          "from": "processing",
+          "to": "done"
+        }
+      ],
+      "updated": "2026-02-27T15:20:30.016308",
+      "completed_at": "2026-02-27T15:20:30.016264",
+      "result": "success"
+    },
+    "FILE_e8971c50_20260227_150633": {
+      "name": "demo_task_150632.txt",
+      "tier": "watcher",
+      "status": "processing",
+      "created": "2026-02-27T15:06:33.769794",
+      "history": [
+        {
+          "timestamp": "2026-02-27T15:06:33.809581",
+          "from": "inbox",
+          "to": "watcher"
+        },
+        {
+          "timestamp": "2026-02-27T15:20:30.032518",
+          "from": "pending",
+          "to": "processing"
+        }
+      ],
+      "updated": "2026-02-27T15:20:30.032502"
+    },
+    "FILE_0f1f2f1a_20260227_145324": {
+      "created": "2026-02-27T15:06:37.491653",
+      "status": "done",
+      "history": [
+        {
+          "timestamp": "2026-02-27T15:06:37.491683",
+          "from": "pending",
+          "to": "processing"
+        },
+        {
+          "timestamp": "2026-02-27T15:07:49.384662",
+          "from": "processing",
+          "to": "done"
+        }
+      ],
+      "updated": "2026-02-27T15:07:49.384652",
+      "completed_at": "2026-02-27T15:07:49.384618",
+      "result": "success"
+    },
+    "FILE_04a793d7_20260227_145325": {
+      "created": "2026-02-27T15:07:49.431891",
+      "status": "processing",
+      "history": [
+        {
+          "timestamp": "2026-02-27T15:07:49.431914",
+          "from": "pending",
+          "to": "processing"
+        }
+      ],
+      "updated": "2026-02-27T15:07:49.431910"
+    },
+    "FILE_0f1f2f1a_20260227_151553": {
+      "name": "demo_task.txt",
+      "tier": "inbox",
+      "status": "pending",
+      "created": "2026-02-27T15:15:53.689398",
+      "history": []
+    },
+    "FILE_e8971c50_20260227_151553": {
+      "name": "demo_task_150632.txt",
+      "tier": "inbox",
+      "status": "pending",
+      "created": "2026-02-27T15:15:53.736095",
+      "history": []
+    },
+    "FILE_c3c78356_20260227_151553": {
+      "name": "demo_workflow.txt",
+      "tier": "inbox",
+      "status": "pending",
+      "created": "2026-02-27T15:15:53.776511",
+      "history": []
+    },
+    "FILE_04a793d7_20260227_151553": {
+      "name": "invoice_payment.txt",
+      "tier": "inbox",
+      "status": "pending",
+      "created": "2026-02-27T15:15:53.816233",
+      "history": []
+    },
+    "FILE_dad591af_20260227_151553": {
+      "name": "qwen_test_task.txt",
+      "tier": "inbox",
+      "status": "pending",
+      "created": "2026-02-27T15:15:53.878515",
+      "history": []
+    },
+    "FILE_2c7f0d1d_20260227_151553": {
+      "name": "test_qwen.txt",
+      "tier": "inbox",
+      "status": "pending",
+      "created": "2026-02-27T15:15:53.934002",
+      "history": []
+    },
+    "FILE_d41d8cd9_20260227_151701": {
+      "name": "mytask.txt",
+      "tier": "inbox",
+      "status": "pending",
+      "created": "2026-02-27T15:17:01.231718",
+      "history": []
+    },
+    "FILE_dad591af_20260227_145325": {
+      "created": "2026-02-27T15:17:50.859769",
+      "status": "processing",
+      "history": [
+        {
+          "timestamp": "2026-02-27T15:17:50.859808",
+          "from": "pending",
+          "to": "processing"
+        }
+      ],
+      "updated": "2026-02-27T15:17:50.859801"
+    },
+    "FILE_2c7f0d1d_20260227_145325": {
+      "created": "2026-02-27T15:18:55.064733",
+      "status": "done",
+      "history": [
+        {
+          "timestamp": "2026-02-27T15:18:55.064774",
+          "from": "pending",
+          "to": "processing"
+        },
+        {
+          "timestamp": "2026-02-27T15:19:47.078930",
+          "from": "processing",
+          "to": "done"
+        }
+      ],
+      "updated": "2026-02-27T15:19:47.078922",
+      "completed_at": "2026-02-27T15:19:47.078894",
+      "result": "success"
+    }
+  },
+  "statistics": {
+    "total_received": 13,
+    "total_processed": 3,
+    "total_pending": 13,
+    "processing_errors": 0
+  }
+}

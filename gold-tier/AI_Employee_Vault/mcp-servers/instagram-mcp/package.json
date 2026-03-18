@@ -1,0 +1,25 @@
+{
+  "name": "instagram-mcp",
+  "version": "1.0.0",
+  "description": "Instagram Graph API MCP Server for AI Employee Vault",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "instagram-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": [
+    "instagram",
+    "mcp",
+    "social-media",
+    "graph-api",
+    "facebook"
+  ],
+  "author": "AI Employee Vault",
+  "license": "MIT"
+}

@@ -1,0 +1,2 @@
+## Qwen Added Memories
+- User's Gold Tier Hackathon Requirements: 1) Odoo Accounting + MCP integration (15-20h), 2) Facebook integration (8-12h), 3) Instagram integration (8-12h), 4) Twitter (X) integration (6-10h), 5) Ralph Wiggum autonomous loop (4-6h), 6) Weekly business audit automation (4-6h), 7) Error recovery system (3-5h), 8) Comprehensive logging (2-4h), 9) Documentation (4-6h). Total estimated: 46-81 hours. User wants to implement these themselves - I should only help when asked.

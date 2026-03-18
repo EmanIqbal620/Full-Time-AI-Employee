@@ -1,0 +1,89 @@
+{
+	"folders": [
+		{
+			"name": "AI Employee - Bronze Tier",
+			"path": "."
+		},
+		{
+			"name": "AI Employee Vault",
+			"path": "AI_Employee_Vault"
+		}
+	],
+	"settings": {
+		"files.watcherExclude": {
+			"**/.git/objects/**": true,
+			"**/.git/subtree-cache/**": true,
+			"**/node_modules/**": true,
+			"**/__pycache__/**": true,
+			"**/*.pyc": true
+		},
+		"files.exclude": {
+			"**/__pycache__": true,
+			"**/*.pyc": true
+		},
+		"python.defaultInterpreterPath": "${workspaceFolder}/venv/bin/python",
+		"python.terminal.activateEnvironment": true,
+		"markdown.preview.refreshInterval": 2000
+	},
+	"extensions": {
+		"recommendations": [
+			"yzhang.markdown-all-in-one",
+			"ms-python.python",
+			"ms-python.vscode-pylance",
+			"bierner.markdown-preview-github-stylesheet"
+		]
+	},
+	"launch": {
+		"configurations": [
+			{
+				"name": "🚀 Run Filesystem Watcher",
+				"type": "python",
+				"request": "launch",
+				"program": "${workspaceFolder}/watchers/filesystem_watcher.py",
+				"console": "integratedTerminal",
+				"cwd": "${workspaceFolder}",
+				"args": [
+					"${workspaceFolder}/AI_Employee_Vault",
+					"${workspaceFolder}/file_drop"
+				]
+			},
+			{
+				"name": "📊 Run TUI Dashboard",
+				"type": "python",
+				"request": "launch",
+				"program": "${workspaceFolder}/orchestrator.py",
+				"console": "integratedTerminal",
+				"cwd": "${workspaceFolder}",
+				"args": [
+					"${workspaceFolder}/AI_Employee_Vault",
+					"--tui"
+				]
+			},
+			{
+				"name": "⚡ Run Orchestrator (Single Cycle)",
+				"type": "python",
+				"request": "launch",
+				"program": "${workspaceFolder}/orchestrator.py",
+				"console": "integratedTerminal",
+				"cwd": "${workspaceFolder}",
+				"args": [
+					"${workspaceFolder}/AI_Employee_Vault"
+				]
+			},
+			{
+				"name": "🔁 Run Orchestrator (Continuous)",
+				"type": "python",
+				"request": "launch",
+				"program": "${workspaceFolder}/orchestrator.py",
+				"console": "integratedTerminal",
+				"cwd": "${workspaceFolder}",
+				"args": [
+					"${workspaceFolder}/AI_Employee_Vault",
+					"--continuous",
+					"--interval",
+					"60"
+				]
+			}
+		]
+	}
+}

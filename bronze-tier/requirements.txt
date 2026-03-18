@@ -1,0 +1,11 @@
+# AI Employee - Bronze Tier Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+watchdog>=3.0.0
+
+# Beautiful Terminal UI
+rich>=13.0.0
+
+# Optional: For future enhancements
+# python-dotenv>=1.0.0
